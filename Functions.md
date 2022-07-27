@@ -1,3 +1,6 @@
+A series of statements which returns some value to a caller. It can also be passed zero or more [arguments](https://docs.python.org/3/glossary.html#term-argument) which may be used in the execution of the body. See also [parameter](https://docs.python.org/3/glossary.html#term-parameter), [method](https://docs.python.org/3/glossary.html#term-method), and the [Function definitions](https://docs.python.org/3/reference/compound_stmts.html#function) section.    
+-- [Python docs](https://docs.python.org/3/glossary.html#term-function)
+
 ![imagen](https://user-images.githubusercontent.com/3137148/181133948-b4246ce8-1919-4d59-8a1a-6160b19cdbf7.png)
 
 ### Return
