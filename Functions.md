@@ -37,6 +37,19 @@ Variadic keyword parameters are a bit less common, but still appear throughout P
 ![imagen](https://user-images.githubusercontent.com/3137148/181587061-fff8bc33-2067-420a-a4f7-f0f9dd1e58e4.png)
 ![imagen](https://user-images.githubusercontent.com/3137148/181591623-5903c58f-1060-454c-8274-2120f1e9e56c.png)
 
+# Excercises
+In this exercise, you'll write a function named create_profile. This function should require at least one positional argument (someone's given name, and a variadic collection of surnames or modifiers) and must handle a variadic collection of keyword-specified arguments with details from a profile.
+
+You'll need to define the function signature so that it can be called in the following valid ways:
+
+create_profile('Sam')
+create_profile('Sam', role='Instructor')
+create_profile('Martin', 'Luther', 'King', 'Jr', born=1929, died=1968)
+create_profile("Sebastian", "Thrun", cofounded="Udacity", experience="Stanford Professor")
+
+![imagen](https://user-images.githubusercontent.com/3137148/181600465-1ffa4f82-cbc3-44ef-ae5b-97fed70d7b1e.png)
+
+
 # Reference
 https://docs.python.org/3/tutorial/controlflow.html#defining-functions
 https://realpython.com/python-return-statement/
