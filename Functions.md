@@ -14,6 +14,9 @@ Sometimes, it's correct to return multiple values from a function. For this, you
 
 # Keyword arguments
 
+
+![imagen](https://user-images.githubusercontent.com/3137148/181587061-fff8bc33-2067-420a-a4f7-f0f9dd1e58e4.png)
+
 # Reference
 https://docs.python.org/3/tutorial/controlflow.html#defining-functions
 https://realpython.com/python-return-statement/
