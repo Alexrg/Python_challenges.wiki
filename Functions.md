@@ -12,4 +12,11 @@ Sometimes, it's correct to return multiple values from a function. For this, you
 
 # Function scope
 
+# Keyword arguments
+
+# Reference
+https://docs.python.org/3/tutorial/controlflow.html#defining-functions
+https://realpython.com/python-return-statement/
+
+
 
