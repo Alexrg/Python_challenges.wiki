@@ -14,6 +14,13 @@ Sometimes, it's correct to return multiple values from a function. For this, you
 
 # Keyword arguments
 
+Variadic Arguments
+
+So far, we've seen that arguments can be supplied either by position or by name, and that arguments are matched to named parameters (which might have default values) from the function signature when the function is invoked. What happens if we want to capture an argument that we don't expect?
+
+Variadic parameters are Python's answer to that question. A variadic parameter collection collects excess arguments (that would otherwise go unmatched to a parameter) into a data structure, for the function implementation's use. We'll see two kinds of variadic parameters: variadic positional parameters and variadic keyword parameters.
+
+
 
 ![imagen](https://user-images.githubusercontent.com/3137148/181587061-fff8bc33-2067-420a-a4f7-f0f9dd1e58e4.png)
 
