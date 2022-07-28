@@ -37,8 +37,10 @@ Variadic keyword parameters are a bit less common, but still appear throughout P
 ![imagen](https://user-images.githubusercontent.com/3137148/181587061-fff8bc33-2067-420a-a4f7-f0f9dd1e58e4.png)
 ![imagen](https://user-images.githubusercontent.com/3137148/181591623-5903c58f-1060-454c-8274-2120f1e9e56c.png)
 
-# Documentation
+# Stlye
 https://peps.python.org/pep-0257/
+PEP 257 - Docstring Conventions
+PEP 8 - Style Guide for Python Code
 
 # Excercises
 In this exercise, you'll write a function named create_profile. This function should require at least one positional argument (someone's given name, and a variadic collection of surnames or modifiers) and must handle a variadic collection of keyword-specified arguments with details from a profile.
