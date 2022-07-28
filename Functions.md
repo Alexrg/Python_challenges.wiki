@@ -23,6 +23,7 @@ Variadic parameters are Python's answer to that question. A variadic parameter c
 
 
 ![imagen](https://user-images.githubusercontent.com/3137148/181587061-fff8bc33-2067-420a-a4f7-f0f9dd1e58e4.png)
+![imagen](https://user-images.githubusercontent.com/3137148/181591623-5903c58f-1060-454c-8274-2120f1e9e56c.png)
 
 # Reference
 https://docs.python.org/3/tutorial/controlflow.html#defining-functions
