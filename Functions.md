@@ -37,6 +37,23 @@ Variadic keyword parameters are a bit less common, but still appear throughout P
 ![imagen](https://user-images.githubusercontent.com/3137148/181587061-fff8bc33-2067-420a-a4f7-f0f9dd1e58e4.png)
 ![imagen](https://user-images.githubusercontent.com/3137148/181591623-5903c58f-1060-454c-8274-2120f1e9e56c.png)
 
+## Lambda Functions
+Lambda functions are anonymous, on-the-fly functions that are used for simple callables that don't need to clutter the local namespace.
+
+**Pros:**
+***
+Being anonymous, lambda functions can be easily passed without being assigned to a variable.
+Lambda functions are inline functions and thus execute comparatively faster.
+Many times lambda functions make code much more readable by avoiding the logical jumps caused by function calls. 
+**cons:**
+***
+Lambda functions can have only one expression.
+Lambda functions cannot have a docstring.
+Many times lambda functions make code difficult to read.
+
+![imagen](https://user-images.githubusercontent.com/3137148/181933317-182786d3-9f9f-447a-94b6-ab555125e82e.png)
+
+
 # Stlye
 https://peps.python.org/pep-0257/
 PEP 257 - Docstring Conventions
