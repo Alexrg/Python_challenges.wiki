@@ -77,5 +77,9 @@ https://docs.python.org/3/tutorial/controlflow.html#defining-functions
 https://realpython.com/python-return-statement/
 https://docs.python.org/3/tutorial/controlflow.html#function-examples
 https://docs.python.org/3/tutorial/controlflow.html#unpacking-argument-lists
+https://youtu.be/5W1mQ1XniYY?t=14
+
+![imagen](https://user-images.githubusercontent.com/3137148/182183740-88f535ec-df98-4c16-8967-6a0e02fa18d1.png)
+
 
 
