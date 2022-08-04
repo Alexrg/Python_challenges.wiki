@@ -59,6 +59,14 @@ https://peps.python.org/pep-0257/
 PEP 257 - Docstring Conventions
 PEP 8 - Style Guide for Python Code
 
+# Decorators
+def print_args(function):
+    def wrapper(*args, **kwargs):
+        print(args, kwargs)
+        return function(*args, **kwargs)
+    return wrapper
+This decorator captures a function, and creates and returns a new function named wrapper. The wrapper function captures any collection of arguments, prints them out, and then forwards them to the supplied function. Let's take a look at this decorator in action
+
 # Excercises
 In this exercise, you'll write a function named create_profile. This function should require at least one positional argument (someone's given name, and a variadic collection of surnames or modifiers) and must handle a variadic collection of keyword-specified arguments with details from a profile.
 
