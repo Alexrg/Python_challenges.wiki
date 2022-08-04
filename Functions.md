@@ -60,11 +60,13 @@ PEP 257 - Docstring Conventions
 PEP 8 - Style Guide for Python Code
 
 # Decorators
-def print_args(function):
-    def wrapper(*args, **kwargs):
-        print(args, kwargs)
-        return function(*args, **kwargs)
-    return wrapper
+def print_args(function):    
+    def wrapper(*args, **kwargs):    
+        print(args, kwargs)    
+        return function(*args, **kwargs)    
+    return wrapper    
+![imagen](https://user-images.githubusercontent.com/3137148/182736861-3290c86d-0207-48dd-8fef-fef8944a2403.png)
+
 This decorator captures a function, and creates and returns a new function named wrapper. The wrapper function captures any collection of arguments, prints them out, and then forwards them to the supplied function. Let's take a look at this decorator in action
 
 # Excercises
