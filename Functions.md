@@ -69,6 +69,9 @@ def print_args(function):
 
 This decorator captures a function, and creates and returns a new function named wrapper. The wrapper function captures any collection of arguments, prints them out, and then forwards them to the supplied function. Let's take a look at this decorator in action
 
+![imagen](https://user-images.githubusercontent.com/3137148/182737395-c0ae94cb-8282-4028-925c-2f9f0213cab5.png)
+
+
 # Excercises
 In this exercise, you'll write a function named create_profile. This function should require at least one positional argument (someone's given name, and a variadic collection of surnames or modifiers) and must handle a variadic collection of keyword-specified arguments with details from a profile.
 
