@@ -7,3 +7,4 @@ https://docs.python.org/3/library/exceptions.html#exception-hierarchy
 https://docs.python.org/3/library/exceptions.html
 https://docs.python.org/3/tutorial/errors.html
 https://docs.python.org/3/library/exceptions.html#exception-hierarchy
+https://docs.python.org/3/tutorial/erroars.html#raising-exceptions
