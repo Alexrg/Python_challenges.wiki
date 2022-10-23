@@ -3,10 +3,6 @@ A series of statements which returns some value to a caller. It can also be pass
 
 ![imagen](https://user-images.githubusercontent.com/3137148/181133948-b4246ce8-1919-4d59-8a1a-6160b19cdbf7.png)
 
-## Generator Functions
-A generatot funcion is defined as a special type of function that contains the keyword yield. Thif function can produce a stream of values when called. A generator function looks like a normal function, except it contains the keyword yield.
-When called, a generator function returns a generator iterator that can produce subsequent values on demand by running the function until it encounters a yield statement, and then pausing. In this way, generators are an advanced way to describe a stream of data.
-
 ### Return
 All functions calls return one object, although that object might be None (signifying no value) or a tuple containing multiple elements (signifying multiple values).
 
@@ -14,11 +10,15 @@ If there is no return statement, or just a bare return, the object returned is N
 
 Sometimes, it's correct to return multiple values from a function. For this, you can return a tuple of values.
 
+## Generator Functions
+A generatot funcion is defined as a special type of function that contains the keyword yield. Thif function can produce a stream of values when called. A generator function looks like a normal function, except it contains the keyword yield.
+When called, a generator function returns a generator iterator that can produce subsequent values on demand by running the function until it encounters a yield statement, and then pausing. In this way, generators are an advanced way to describe a stream of data.
+
+
+
 # Function scope
 
 # Keyword arguments
-
-
 
 ## Variadic Arguments
 So far, we've seen that arguments can be supplied either by position or by name, and that arguments are matched to named parameters (which might have default values) from the function signature when the function is invoked. What happens if we want to capture an argument that we don't expect?
