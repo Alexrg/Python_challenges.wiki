@@ -3,6 +3,11 @@ A series of statements which returns some value to a caller. It can also be pass
 
 ![imagen](https://user-images.githubusercontent.com/3137148/181133948-b4246ce8-1919-4d59-8a1a-6160b19cdbf7.png)
 
+# Iterators and Generators
+## Generator Functions
+A generatot funcion is defined as a special type of function that contains the keyword yield. Thif function can produce a stream of values when called. A generator function looks like a normal function, except it contains the keyword yield.
+When called, a generator function returns a generator iterator that can produce subsequent values on demand by running the function until it encounters a yield statement, and then pausing. In this way, generators are an advanced way to describe a stream of data.
+
 ### Return
 All functions calls return one object, although that object might be None (signifying no value) or a tuple containing multiple elements (signifying multiple values).
 
@@ -125,5 +130,5 @@ https://youtu.be/5W1mQ1XniYY?t=14
 
 ![imagen](https://user-images.githubusercontent.com/3137148/182183740-88f535ec-df98-4c16-8967-6a0e02fa18d1.png)
 
-
+Udacity.com
 
